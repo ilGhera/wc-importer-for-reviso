@@ -1,8 +1,8 @@
 === ilGhera WooCommerce Importer for Reviso ===
 Contributors: ghera74
 Tags: Reviso, Contabilità in Cloud, Team System, Danea Easyfatt, Fatturazione
-Version: 1.0.13
-Stable tag: 1.0.13
+Version: 1.0.14
+Stable tag: 1.0.14
 Requires at least: 5.0
 Tested up to: 7.2
 WC tested up to: 11.3.1
@@ -58,6 +58,12 @@ This plugin sends data to an external service, like the products bought by the u
 4. Import products
 
 == Changelog ==
+
+= 1.0.14 =
+Release Date: 10 December 2026
+
+* Compatibility: WordPress 7.2
+
 
 = 1.0.13 =
 Release Date: 26 November 2026
